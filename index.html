@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="V8 Pizzaria — Toda pizza tem uma história. Qual será a sua hoje?">
+  <title>V8 Pizzaria | Sua próxima história começa aqui</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topline">FEITA PARA QUEM TEM FOME DE UMA BOA HISTÓRIA</div>
+  <header class="header">
+    <a class="brand" href="#inicio" aria-label="V8 Pizzaria início">
+      <span class="brand-mark">V<span>8</span></span>
+      <span class="brand-name">PIZZARIA<small>ACELERE SEU SABOR</small></span>
+    </a>
+    <nav><a href="#cardapio">Cardápio</a><a href="#sobre">Nossa história</a></nav>
+    <button class="cart-button" id="open-cart">MEU PEDIDO <span id="cart-count">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> UMA EXPERIÊNCIA FORA DO COMUM</p>
+        <h1>TODA PIZZA<br>TEM UMA <em>HISTÓRIA.</em></h1>
+        <p class="hero-copy">Qual será a sua hoje? Escolha seus sabores favoritos e deixe o resto com a gente.</p>
+        <a class="primary-button" href="#cardapio">ESCOLHER MINHA PIZZA <b>↗</b></a>
+      </div>
+      <div class="hero-art" role="img" aria-label="Pizza artesanal em destaque">
+        <div class="speed-ring"></div>
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=900" alt="" onerror="this.style.display='none'">
+        <div class="hero-stamp">V8<br><small>HOT<br>SLICE</small></div>
+        <div class="hero-note">SABOR EM<br>ALTA VELOCIDADE</div>
+      </div>
+      <div class="hero-bottom"><span>01 / SABOR</span><span>INGREDIENTES SELECIONADOS • PREPARO NA HORA</span><span>V8 PIZZARIA</span></div>
+    </section>
+
+    <section class="menu-section" id="cardapio">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span></span> ESCOLHA SUA PRÓXIMA HISTÓRIA</p><h2>NO NOSSO <em>CARDÁPIO</em></h2></div>
+        <p>Sabores feitos para acelerar<br>seu momento.</p>
+      </div>
+      <div class="category-row" id="categories"></div>
+      <div class="product-grid" id="products"></div>
+    </section>
+
+    <section class="story" id="sobre">
+      <div class="story-v8">V8<span>.</span></div>
+      <div><p class="eyebrow"><span></span> MAIS QUE PIZZA</p><h2>TODA PIZZA TEM<br>UMA <em>HISTÓRIA.</em></h2>
+      <p>Estamos preparando uma experiência especial para transformar cada pedido em um momento memorável.</p></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#inicio"><span class="brand-mark">V<span>8</span></span><span class="brand-name">PIZZARIA<small>ACELERE SEU SABOR</small></span></a><span>© <span id="year"></span> V8 Pizzaria. Todos os direitos reservados.</span></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Meu pedido" aria-hidden="true">
+    <div class="drawer-head"><div><p class="eyebrow">SUA ESCOLHA</p><h2>MEU PEDIDO</h2></div><button class="icon-button" id="close-cart" aria-label="Fechar">✕</button></div>
+    <div id="cart-items" class="cart-items"><div class="empty-cart">Seu carrinho está vazio.<br>Que tal escolher uma pizza?</div></div>
+    <div class="checkout">
+      <label for="customer-name">Seu nome</label><input id="customer-name" placeholder="Como podemos chamar você?">
+      <label for="customer-address">Endereço de entrega</label><textarea id="customer-address" rows="2" placeholder="Rua, número, bairro e referência"></textarea>
+      <label for="customer-notes">Observações (opcional)</label><textarea id="customer-notes" rows="2" placeholder="Ex.: tirar cebola, tocar a campainha..."></textarea>
+      <div class="delivery-line"><span>Taxa de entrega</span><strong id="delivery-value">A combinar</strong></div>
+      <div class="total-line"><span>Total dos produtos</span><strong id="subtotal">R$ 0,00</strong></div>
+      <button id="send-whatsapp" class="primary-button full">ENVIAR PEDIDO PELO WHATSAPP <b>↗</b></button>
+      <small class="checkout-note">O pagamento e a taxa de entrega serão combinados diretamente com a pizzaria.</small>
+    </div>
+  </aside>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
